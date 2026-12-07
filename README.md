@@ -44,7 +44,7 @@ nexsolved@github:~$ neofetch --minimal
 
 <br/><br/>
 
-[![Baixar última versão](https://img.shields.io/badge/Download-v2.7.0%20PT--BR-1e87f0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nexsolved/ryzen-controller-ideapad-gaming-3/releases/latest)
+<a href="https://github.com/nexsolved/ryzen-controller-ideapad-gaming-3/releases/latest"><img src="assets/badge-download.svg" alt="Baixar v2.7.0 (PT-BR)" height="36" /></a>
 
 </div>
 
@@ -57,7 +57,7 @@ nexsolved@github:~$ neofetch --minimal
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-0d1117?style=for-the-badge&logo=electron&logoColor=47848F)
+<img src="assets/badge-electron.svg" alt="Electron" height="28" />
 ![Vite](https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=646CFF)
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
@@ -93,3 +93,4 @@ Tem alguma ideia, sugestão de melhoria ou quer trocar uma ideia sobre projetos?
 [![GitHub](https://img.shields.io/badge/GitHub-nexsolved-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nexsolved)
 
 </div>
+
