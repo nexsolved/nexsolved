@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="760" height="135" viewBox="0 0 760 135">
+  <rect width="760" height="135" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="6" height="135" rx="3" fill="#1e87f0"/>
+  <text x="28" y="38" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20">ryzen-controller-ideapad-gaming-3</text>
+  <rect x="640" y="18" width="95" height="26" rx="13" fill="#1e87f0"/>
+  <text x="687" y="35" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="12">v2.7.0 PT-BR</text>
+  <text x="28" y="68" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">Edicao modificada e modernizada em PT-BR do Ryzen Controller, calibrada para</text>
+  <text x="28" y="90" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">Lenovo IdeaPad Gaming 3 (Ryzen 5 5600H / Ryzen 7 5800H) com perfis prontos.</text>
+  <circle cx="34" cy="113" r="5" fill="#3178c6"/>
+  <text x="46" y="117" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12">TypeScript • Electron • Vite • RyzenAdj v0.16.0</text>
+  <text x="735" y="117" text-anchor="end" fill="#32d296" font-family="Consolas, monospace" font-size="12">Clique para abrir →</text>
+</svg>
