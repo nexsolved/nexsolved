@@ -38,13 +38,13 @@ nexsolved@github:~$ neofetch --minimal
 
 <div align="center">
 
-<a href="https://github.com/nexsolved/ryzen-controller-ptbr">
+<a href="https://github.com/nexsolved/ryzen-controller">
   <img src="assets/featured-ryzen.svg" alt="Ryzen Controller — Lenovo IdeaPad Gaming 3 Edition" width="760" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/nexsolved/ryzen-controller-ptbr/releases/latest"><img src="assets/badge-download.svg" alt="Baixar v2.7.0 (PT-BR)" height="36" /></a>
+<a href="https://github.com/nexsolved/ryzen-controller/releases/latest"><img src="assets/badge-download.svg" alt="Baixar v2.7.0 (PT-BR)" height="36" /></a>
 
 </div>
 
@@ -93,5 +93,6 @@ Tem alguma ideia, sugestão de melhoria ou quer trocar uma ideia sobre projetos?
 [![GitHub](https://img.shields.io/badge/GitHub-nexsolved-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nexsolved)
 
 </div>
+
 
 
